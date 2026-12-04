@@ -1,7 +1,7 @@
 {
-  "name": "Galan Jabal — Backend Developer Portfolio",
+  "name": "Galan Jabal — Fullstack Developer Portfolio",
   "short_name": "GJ Portfolio",
-  "description": "Backend Developer portfolio featuring Python, Go, REST APIs, and full-stack web projects.",
+  "description": "Fullstack developer portfolio featuring Python, Go, React, Next.js, PostgreSQL, and nine production and personal projects.",
   "start_url": "index.html",
   "display": "standalone",
   "background_color": "#f8fafc",

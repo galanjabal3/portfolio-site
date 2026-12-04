@@ -5,7 +5,7 @@ technical skills, and selected work to recruiters or hiring teams.
 
 ## Files
 
-- `index.html` - Main portfolio page (6 project cards, hero, about, skills, contact).
+- `index.html` - Main portfolio page (9 project cards, hero, about, skills, contact).
 - `styles.css` - Responsive styling with CSS variables, grid layouts, and animations.
 - `script.js` - Project search, category filtering, modal, hamburger menu, scroll reveal.
 - `resume.html` - Standalone print-optimized A4 resume (Ctrl+P to save as PDF).
@@ -15,9 +15,9 @@ technical skills, and selected work to recruiters or hiring teams.
 
 ## Features
 
-- **7 project cards** — Sobat Pintar, Kantin, Toki Chat Bot, Auto Tester, Linkas, Pixel Drift, BootPy
+- **9 project cards** — Sobat Pintar, Kantin, Toki Chat Bot, Auto Tester, BootPy, Linkas, Pixel Drift, FlowAlchemy, Trivium S&R
 - **AI-assisted badges** — all projects marked as AI-assisted development (Codex, Gemini, Claude, Opencode)
-- **Search & filter** — real-time search by name/description + category filter (AI, Full-Stack, Bot, Tooling)
+- **Search & filter** — real-time search by name/description + category filter (AI, Full-Stack, Bot, API, Game, Tooling)
 - **Case study modal** — detailed contribution breakdown for each project
 - **Resume page** — print-optimized A4 layout with sidebar
 - **Mobile responsive** — hamburger menu, single-column layout on small screens
@@ -44,11 +44,11 @@ open portfolio-site/index.html
 
 ## Notes
 
-- Project links point to GitHub repositories.
+- Project links point to GitHub repositories; Trivium S&R is a personal project with a private repository, so it links to the live demo only.
 - Visual assets are in the `assets/` folder.
 - LinkedIn is linked externally at:
   `https://www.linkedin.com/in/galan-jabal-nur-8a1ba5234/`
-- Domain used in meta tags: `https://galanjabal.dev/` (update if different)
+- Domain used in meta tags: `https://galanjabal3.github.io/portfolio-site/`
 
 ## Deployment
 
